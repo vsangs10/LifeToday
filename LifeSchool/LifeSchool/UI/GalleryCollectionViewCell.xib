@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="cell" id="gTV-IL-0wX" customClass="GalleryCollectionViewCell" customModule="LifeSchool" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="200" height="200"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="200" height="200"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VDJ-Ip-rWb">
+                        <rect key="frame" x="0.0" y="0.0" width="200" height="200"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Q8b-Mh-LKG">
+                                <rect key="frame" x="5" y="5" width="190" height="190"/>
+                            </imageView>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pB4-rg-I7T">
+                                <rect key="frame" x="79.333333333333329" y="89.666666666666671" width="41.333333333333329" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="Q8b-Mh-LKG" secondAttribute="trailing" constant="5" id="Dih-PQ-0vA"/>
+                            <constraint firstItem="pB4-rg-I7T" firstAttribute="centerX" secondItem="VDJ-Ip-rWb" secondAttribute="centerX" id="I4z-zP-Idb"/>
+                            <constraint firstItem="Q8b-Mh-LKG" firstAttribute="leading" secondItem="VDJ-Ip-rWb" secondAttribute="leading" constant="5" id="Oa8-ka-IKj"/>
+                            <constraint firstItem="Q8b-Mh-LKG" firstAttribute="top" secondItem="VDJ-Ip-rWb" secondAttribute="top" constant="5" id="PR8-1C-9am"/>
+                            <constraint firstAttribute="bottom" secondItem="Q8b-Mh-LKG" secondAttribute="bottom" constant="5" id="SxZ-zH-MU8"/>
+                            <constraint firstItem="pB4-rg-I7T" firstAttribute="centerY" secondItem="VDJ-Ip-rWb" secondAttribute="centerY" id="qFT-hz-kk1"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="VDJ-Ip-rWb" secondAttribute="trailing" id="4fd-SZ-LPk"/>
+                <constraint firstItem="VDJ-Ip-rWb" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="RWM-E3-REb"/>
+                <constraint firstItem="VDJ-Ip-rWb" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="aP3-C2-Wqx"/>
+                <constraint firstAttribute="bottom" secondItem="VDJ-Ip-rWb" secondAttribute="bottom" id="yet-wW-Zig"/>
+            </constraints>
+            <size key="customSize" width="139" height="127"/>
+            <connections>
+                <outlet property="imageLabel" destination="pB4-rg-I7T" id="XZI-H1-itD"/>
+                <outlet property="imageView" destination="Q8b-Mh-LKG" id="F0h-5X-c7i"/>
+            </connections>
+            <point key="canvasLocation" x="142.74809160305344" y="14.084507042253522"/>
+        </collectionViewCell>
+    </objects>
+</document>
